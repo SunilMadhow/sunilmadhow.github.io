@@ -4,7 +4,7 @@ title: "Publications"
 
 **"Deep lifts": Neural networks can generalize even with the dumbest optimizer**\
 Sunil Madhow and Yu-Xiang Wang.\
-*Manuscript, 2026.*\
+*International Conference on Learning Representations (ICLR), 2027.*\
 [arXiv](https://arxiv.org/abs/2610.23009)
 
 **Learnable Chernoff Baselines for Inference-Time Alignment**\
